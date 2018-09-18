@@ -14,3 +14,9 @@ roslaunch simulation simulation.launch
 ```
 roslaunch rpl_exploration exploration.launch
 ```
+5. When terminal running (4.) prints `Sending initial goal...` arm the drone by running:
+```
+roslaunch simulation arm.launch
+```
+```
+
