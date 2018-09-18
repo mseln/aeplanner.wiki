@@ -18,3 +18,4 @@ roslaunch rpl_exploration exploration.launch
 ```
 roslaunch simulation arm.launch
 ```
+6. Watch the exploration progress in rviz
