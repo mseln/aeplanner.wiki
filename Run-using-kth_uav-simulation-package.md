@@ -18,5 +18,3 @@ roslaunch rpl_exploration exploration.launch
 ```
 roslaunch simulation arm.launch
 ```
-```
-
