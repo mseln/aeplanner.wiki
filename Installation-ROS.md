@@ -1,4 +1,4 @@
-Everything from this guide is directly taken from [here](http://wiki.ros.org/kinetic/Installation/Ubuntu)
+Everything in this guide is directly taken from [here](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
 ## Follow the following steps to install ROS kinetic.
 
